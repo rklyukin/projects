@@ -1,0 +1,26 @@
+# .NET
+SurveyDemo/api/bin/
+SurveyDemo/api/obj/
+*.user
+
+# SQLite runtime + demo data (не публикуем)
+*.db
+*.db-shm
+*.db-wal
+
+# Node / Vite
+SurveyDemo/web/node_modules/
+SurveyDemo/web/dist/
+SurveyDemo/web/.vite/
+
+# Playwright
+SurveyDemo/web/test-results/
+SurveyDemo/web/playwright-report/
+SurveyDemo/web/.playwright/
+SurveyDemo/web/blob-report/
+
+# IDE / OS
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
